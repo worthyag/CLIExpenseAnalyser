@@ -22,7 +22,9 @@ private func getSpendPerCategory(expenses: [Expense]) -> String {
         return " No recorded expenses."
     }
     
-    return totalExpensePerCategory(expenses: expenses).map { category, amount in
+    return totalExpensePerCategory(expenses: expenses)
+        .sorted { $0.value > $1.value }
+        .map { category, amount in
         let paddedName = category.label.padding(toLength: 11, withPad: " ", startingAt: 0)
         let formattedAmount = String(format: "%.2f", amount)
         return "\(paddedName):  £\(formattedAmount)"

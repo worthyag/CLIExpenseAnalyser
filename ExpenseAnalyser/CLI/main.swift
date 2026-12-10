@@ -26,33 +26,33 @@ spendingSummary(incomes: incomes, expenses: expenses)
 //spendingSummary(incomes: incomes, expenses: expenses)
 
 
-print(filterTransactionByCategory(category: "Beauty", transactions: incomes), terminator: "\n\n")
-print(filterTransactionByCategory(category: "Food", transactions: incomes), terminator: "\n\n")
-print(filterTransactionByCategory(category: "Beauty", transactions: expenses), terminator: "\n\n")
-print(filterTransactionByCategory(category: "Travel", transactions: expenses), terminator: "\n\n")
-print(filterTransactionByManyCategories(categories: ["Travel", "Food"], transactions: expenses), terminator: "\n\n")
+//print(filterTransactionByCategory(category: "Beauty", transactions: incomes), terminator: "\n\n")
+//print(filterTransactionByCategory(category: "Food", transactions: incomes), terminator: "\n\n")
+//print(filterTransactionByCategory(category: "Beauty", transactions: expenses), terminator: "\n\n")
+//print(filterTransactionByCategory(category: "Travel", transactions: expenses), terminator: "\n\n")
+//print(filterTransactionByManyCategories(categories: ["Travel", "Food"], transactions: expenses), terminator: "\n\n")
 
-print("Result: ", getLargestTransaction(transactions: expenses) ?? "")
-
-
-let a: [Expense] = [
-    Expense(amount: -11.67, description: "McDonalds", category: Category.food),
-    Expense(amount: -11.67, description: "McDonalds", category: Category.food)
-]
-let b: [Income] = [
-    Income(amount: 23.45, description: "Book sale", category: Category.beauty),
-    Income(amount: -23.45, description: "Book sale", category: Category.beauty),
-    Income(amount: 23.45, description: "Book sale", category: Category.beauty)
-]
-
-print("Result: ", getLargestTransaction(transactions: a) ?? "n/a")
+//print("Result: ", getLargestTransaction(transactions: expenses) ?? "")
 
 
+//let a: [Expense] = [
+//    Expense(amount: -11.67, description: "McDonalds", category: Category.food),
+//    Expense(amount: -11.67, description: "McDonalds", category: Category.food)
+//]
+//let b: [Income] = [
+//    Income(amount: 23.45, description: "Book sale", category: Category.beauty),
+//    Income(amount: -23.45, description: "Book sale", category: Category.beauty),
+//    Income(amount: 23.45, description: "Book sale", category: Category.beauty)
+//]
 
-print(totalIncome(incomes: b), terminator: "\n\n")
-print(totalExpense(expenses: a), terminator: "\n\n")
+//print("Result: ", getLargestTransaction(transactions: a) ?? "n/a")
+
+
+
+//print(totalIncome(incomes: b), terminator: "\n\n")
+//print(totalExpense(expenses: a), terminator: "\n\n")
 
 //spendingSummary(incomes: b,expenses: a)
-print(netBalance(income: -20, expense: -10), terminator: "\n\n")
+//print(netBalance(income: -20, expense: -10), terminator: "\n\n")
 
-print(totalExpensePerCategory(expenses: a))
+//print(totalExpensePerCategory(expenses: a))
