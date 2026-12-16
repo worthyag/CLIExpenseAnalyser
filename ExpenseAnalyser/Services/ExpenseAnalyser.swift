@@ -66,12 +66,12 @@ func filterTransactionByCategory(category: Category, transactions: [Transaction]
 }
 
 // Returns [] when empty
-func filterTransactionByManyCategories(categories: [String], transactions: [Transaction]) -> [Transaction] {
+func filterTransactionByManyCategories(categories: [Category], transactions: [Transaction]) -> [Transaction] {
     var filtered: [Transaction] = []
     
     for category in categories {
         filtered.append(contentsOf:
-            transactions.filter { $0.category.label == category}
+            transactions.filter { $0.category == category}
         )
     }
     return filtered

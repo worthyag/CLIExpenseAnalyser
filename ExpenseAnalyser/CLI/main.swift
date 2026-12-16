@@ -26,11 +26,11 @@ spendingSummary(incomes: incomes, expenses: expenses)
 //spendingSummary(incomes: incomes, expenses: expenses)
 
 
-print(filterTransactionByCategory(category: Category.beauty, transactions: expenses), terminator: "\n\n")
+//print(filterTransactionByCategory(category: Category.beauty, transactions: expenses), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Food", transactions: incomes), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Beauty", transactions: expenses), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Travel", transactions: expenses), terminator: "\n\n")
-//print(filterTransactionByManyCategories(categories: ["Travel", "Food"], transactions: expenses), terminator: "\n\n")
+print(filterTransactionByManyCategories(categories: [Category.travel, Category.food], transactions: expenses), terminator: "\n\n")
 
 //print("Result: ", getLargestTransaction(transactions: expenses) ?? "")
 
