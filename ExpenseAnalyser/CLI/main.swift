@@ -32,7 +32,7 @@ spendingSummary(incomes: incomes, expenses: expenses)
 //print(filterTransactionByCategory(category: "Travel", transactions: expenses), terminator: "\n\n")
 print(filterTransactionByManyCategories(categories: [Category.travel, Category.food], transactions: expenses), terminator: "\n\n")
 
-//print("Result: ", getLargestTransaction(transactions: expenses) ?? "")
+print("Result: ", getLargestTransaction(transactions: expenses) ?? "")
 
 
 //let a: [Expense] = [

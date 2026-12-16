@@ -79,7 +79,7 @@ func filterTransactionByManyCategories(categories: [Category], transactions: [Tr
 
 // Returns nil when empty
 func getLargestTransaction(transactions: [Transaction]) -> Transaction? {
-    guard let largest = expenses.max(by: { $0.amount < $1.amount }),
+    guard let largest = transactions.max(by: { $0.amount < $1.amount }),
             isAmountValid(amount: largest.amount) else {
         return nil
     }
