@@ -61,8 +61,8 @@ func totalExpensePerCategory(expenses: [Expense]) -> [Category: Double] {
 }
 
 // Returns [] when empty
-func filterTransactionByCategory(category: String, transactions: [Transaction]) -> [Transaction] {
-    return transactions.filter { $0.category.label == category }
+func filterTransactionByCategory(category: Category, transactions: [Transaction]) -> [Transaction] {
+    return transactions.filter { $0.category == category }
 }
 
 // Returns [] when empty

@@ -26,7 +26,7 @@ spendingSummary(incomes: incomes, expenses: expenses)
 //spendingSummary(incomes: incomes, expenses: expenses)
 
 
-//print(filterTransactionByCategory(category: "Beauty", transactions: incomes), terminator: "\n\n")
+print(filterTransactionByCategory(category: Category.beauty, transactions: expenses), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Food", transactions: incomes), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Beauty", transactions: expenses), terminator: "\n\n")
 //print(filterTransactionByCategory(category: "Travel", transactions: expenses), terminator: "\n\n")
